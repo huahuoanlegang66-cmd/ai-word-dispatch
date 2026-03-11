@@ -1,0 +1,8 @@
+venv/
+.env
+__pycache__/
+*.pyc
+ticket_log.jsonl
+knowledge_base/chroma_db/
+knowledge_base/sop_store.json
+tests/reports/
